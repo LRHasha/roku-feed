@@ -1,0 +1,471 @@
+{
+  "providerName": "The Lightbubbles Syndicate, LLC",
+  "lastUpdated": "2027-01-01T13:45:00-08:00",
+  "language": "en-US",
+  "categories": [
+    {
+      "name": "COLD GRIT",
+      "order": "manual",
+      "playlistName": "cold-grit"
+    }
+  ],
+  "playlists": [
+    {
+      "name": "cold-grit",
+      "itemIds": [
+        "color-test-original",
+        "color-test-fixed",
+        "cold-grit",
+        "cold-grit-dutch-oven",
+        "cold-grit-maya",
+        "cold-grit-between-supper-and-dreams",
+        "cold-grit-nate-mercer-interview",
+        "cold-grit-chirp",
+        "cold-grit-chirp-town-tour",
+        "cold-grit-chirp-apartment",
+        "cold-grit-hootch",
+        "on-being-a-writer-of-fiction",
+        "cassie-walker-beyond-the-character",
+        "elena-keway-on-playing-maya-runninghorse",
+        "judy-prescott-the-heart-of-the-dutch-oven"
+      ]
+    }
+  ],
+  "shortFormVideos": [
+    {
+      "id": "color-test-original",
+      "title": "ORIGINAL - W. A. Larrache Introduces COLD GRIT",
+      "shortDescription": "From the Graybill County Sheriff’s Office, author W. A. Larrache tells the story behind Gideon Yoder’s return home.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/64b7ecf15392849898e0340b21cc9cf7/thumbnails/thumbnail.jpg?time=7s&height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "COLD GRIT"
+      ],
+      "content": {
+        "duration": 162,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/64b7ecf15392849898e0340b21cc9cf7/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-author-introduction.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "color-test-fixed",
+      "title": "COLOR FIX - W. A. Larrache Introduces COLD GRIT",
+      "shortDescription": "From the Graybill County Sheriff’s Office, author W. A. Larrache tells the story behind Gideon Yoder’s return home.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/a6f408354d8aed616b9a883eee36838e/thumbnails/thumbnail.jpg?time=7s&height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "COLD GRIT"
+      ],
+      "content": {
+        "duration": 162,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/a6f408354d8aed616b9a883eee36838e/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-author-introduction.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cold-grit",
+      "title": "Prelude to the Trailer",
+      "shortDescription": "An early video storyboard tracing Grit from his Amish upbringing into a new life, and sketching the world of the forthcoming trailer.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/d3fbcbf7c0291fe53480a8334fb52691/thumbnails/thumbnail.jpg?time=110s&height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "COLD GRIT"
+      ],
+      "content": {
+        "duration": 340,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/d3fbcbf7c0291fe53480a8334fb52691/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cold-grit-dutch-oven",
+      "title": "The Dutch Oven — Rachel’s Appeal",
+      "shortDescription": "Inside the Dutch Oven Café, Rachel asks Grit to fight for Graybill County. A scene study exploring the conversation, performances, and atmosphere of COLD GRIT.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/6e226d63402579d70526f8673858f10a/thumbnails/thumbnail.jpg?time=50s&height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "COLD GRIT"
+      ],
+      "content": {
+        "duration": 129,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/6e226d63402579d70526f8673858f10a/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-dutch-oven.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cold-grit-maya",
+      "title": "Maya Joins the Team",
+      "shortDescription": "Maya Runninghorse arrives at the Graybill County Sheriff’s Office to join Grit and his team. A scene study exploring her welcome, swearing-in, and the beginning of a new chapter in COLD GRIT.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/f9b8d03622df71b0290266db72bad101/thumbnails/thumbnail.jpg?time=50s&height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "COLD GRIT"
+      ],
+      "content": {
+        "duration": 182,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/f9b8d03622df71b0290266db72bad101/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-maya.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cold-grit-between-supper-and-dreams",
+      "title": "Between Supper & Dreams",
+      "shortDescription": "An evening with Grit and Anna. A quiet supper with Tessa gives way to a dream of Anna, old memories, and a call back to duty.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/8369d867caa2116a20b7533e4b13110e/thumbnails/thumbnail.jpg?time=35s&height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "COLD GRIT"
+      ],
+      "content": {
+        "duration": 162,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/8369d867caa2116a20b7533e4b13110e/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-between-supper-and-dreams.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cold-grit-nate-mercer-interview",
+      "title": "An Interview with Nate Mercer",
+      "shortDescription": "Sophie Bennett interviews Nate Mercer, the fictional digital performer who plays Sheriff Gideon \"Grit\" Yoder.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/6a2856c3b0ae7d203284d6ec88d8c931/thumbnails/thumbnail.jpg?time=50s&height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "COLD GRIT"
+      ],
+      "content": {
+        "duration": 192,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/6a2856c3b0ae7d203284d6ec88d8c931/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-nate-mercer-interview.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cold-grit-chirp",
+      "title": "An Interview with Chirp",
+      "shortDescription": "Meet Katie Jo \"Chirp\" Beck, Elm Creek’s quick-witted bartender, in a playful conversation set behind her bar.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/e1d7bf2f08feafec3208ff380600b30f/thumbnails/thumbnail.jpg?time=50s&height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "COLD GRIT"
+      ],
+      "content": {
+        "duration": 311,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/e1d7bf2f08feafec3208ff380600b30f/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-chirp.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cold-grit-chirp-town-tour",
+      "title": "Come Ride with Me — Chirp’s Tour of Elm Creek",
+      "shortDescription": "Ride along with Katie Jo “Chirp” Beck in her little Chevy LUV for a daytime tour of Elm Creek—from The Pub and Alma Jean’s Dutch Oven Café and Bar to the familiar places around town.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/b23b1ad437ab6a0cd574f3a520c5fb14/thumbnails/thumbnail.jpg?time=50s&height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "COLD GRIT"
+      ],
+      "content": {
+        "duration": 128,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/b23b1ad437ab6a0cd574f3a520c5fb14/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-chirp-town-tour.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cold-grit-chirp-apartment",
+      "title": "Chirp’s Apartment Tour",
+      "shortDescription": "Step inside Chirp’s world—from the street and upstairs landing to the rooms she calls home. A proof-of-concept tour exploring her apartment, its lived-in details, and her canine companion.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/df110f315723d58f655354526aa845a3/thumbnails/thumbnail.jpg?time=50s&height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "COLD GRIT"
+      ],
+      "content": {
+        "duration": 84,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/df110f315723d58f655354526aa845a3/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-chirp-apartment.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cold-grit-hootch",
+      "title": "Grit’s Hootch — A Set Walkthrough",
+      "shortDescription": "Step inside Grit’s Hootch with the actor who brings him to life. This proof-of-concept set walkthrough explores the rooms Grit calls home, his Marine Corps keepsakes, his fireside chair, and Tessa’s favorite places.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/ac176e80bbbf9ca8619b1ae80ab270e9/thumbnails/thumbnail.jpg?time=50s&height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "COLD GRIT"
+      ],
+      "content": {
+        "duration": 186,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/ac176e80bbbf9ca8619b1ae80ab270e9/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-hootch.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "on-being-a-writer-of-fiction",
+      "title": "On Being a Writer of Fiction",
+      "shortDescription": "Sophie Bennett talks with W. A. Larrache about making Graybill County feel real, what happens when fictional characters surprise their creator, and why faith matters to the people who live there.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/401e7b90d8377b3fe90a43324df47de6/thumbnails/thumbnail.jpg?height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "Just Talking"
+      ],
+      "content": {
+        "duration": 168,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/401e7b90d8377b3fe90a43324df47de6/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/on-being-a-writer-of-fiction.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cassie-walker-beyond-the-character",
+      "title": "Cassie Walker — Beyond the Character",
+      "shortDescription": "Sophie Bennett sits down with Cassie Walker, the fictional digital actress portraying Katie Jo “Chirp” Beck in COLD GRIT, to explore her character, her connection to Elm Creek and the creative process behind her performance.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/bf67535e5581a2d40d254f9d6f07a49a/thumbnails/thumbnail.jpg?height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "Just Talking"
+      ],
+      "content": {
+        "duration": 395,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/bf67535e5581a2d40d254f9d6f07a49a/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cassie-walker-beyond-the-character.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "elena-keway-on-playing-maya-runninghorse",
+      "title": "Elena Keway — On Playing Maya Runninghorse",
+      "shortDescription": "Sophie Bennett talks with Elena Keway, the fictional digital actress portraying Deputy Maya Runninghorse in COLD GRIT, about Maya’s quiet confidence, the art of listening on screen, and the differences between the performer and her character.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/cbfb258741ac5d391c8eda83887467bc/thumbnails/thumbnail.jpg?height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "Just Talking"
+      ],
+      "content": {
+        "duration": 192,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/cbfb258741ac5d391c8eda83887467bc/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/elena-keway-on-playing-maya-runninghorse.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "judy-prescott-the-heart-of-the-dutch-oven",
+      "title": "Judy Prescott — The Heart of the Dutch Oven",
+      "shortDescription": "Sophie Bennett sits down with Judy Prescott, the fictional digital actress portraying Alma Jean Brenneman in COLD GRIT. Drawing on her own fictional background in restaurant ownership and musical theater, Judy explores Alma Jean’s independence, understanding of people, and the special place the Dutch Oven holds in Graybill County.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/c8324a07890160f94cb369b6d242fd40/thumbnails/thumbnail.jpg?height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "Just Talking"
+      ],
+      "content": {
+        "duration": 236,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/c8324a07890160f94cb369b6d242fd40/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/judy-prescott-the-heart-of-the-dutch-oven.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
+        ]
+      }
+    }
+  ]
+}

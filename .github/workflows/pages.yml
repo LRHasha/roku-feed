@@ -26,6 +26,7 @@ jobs:
         run: |
           mkdir -p _site
           cp feed.json README.md _site/
+          cp test-feed.json _site/
           if [ -d captions ]; then cp -r captions _site/; fi
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
