@@ -1,0 +1,44 @@
+{
+  "providerName": "The Lightbubbles Syndicate, LLC",
+  "lastUpdated": "2027-01-01T10:50:00-08:00",
+  "language": "en-US",
+  "categories": [
+    {
+      "name": "COLD GRIT",
+      "order": "manual",
+      "playlistName": "cold-grit"
+    }
+  ],
+  "playlists": [
+    {
+      "name": "cold-grit",
+      "itemIds": [
+        "cold-grit-author-introduction"
+      ]
+    }
+  ],
+  "shortFormVideos": [
+    {
+      "id": "cold-grit-author-introduction",
+      "title": "W. A. Larrache Introduces COLD GRIT",
+      "shortDescription": "From the Graybill County Sheriff’s Office, author W. A. Larrache tells the story behind Gideon Yoder’s return home.",
+      "thumbnail": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/64b7ecf15392849898e0340b21cc9cf7/thumbnails/thumbnail.jpg?time=7s&height=600",
+      "genres": [
+        "Entertainment"
+      ],
+      "tags": [
+        "COLD GRIT"
+      ],
+      "content": {
+        "duration": 162,
+        "videos": [
+          {
+            "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/64b7ecf15392849898e0340b21cc9cf7/manifest/video.m3u8",
+            "quality": "FHD",
+            "videoType": "HLS"
+          }
+        ]
+      }
+    }
+  ]
+}
