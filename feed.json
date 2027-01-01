@@ -1,6 +1,6 @@
 {
   "providerName": "The Lightbubbles Syndicate, LLC",
-  "lastUpdated": "2027-01-01T10:58:13-08:00",
+  "lastUpdated": "2027-01-01T12:32:53-08:00",
   "language": "en-US",
   "categories": [
     {
@@ -50,6 +50,13 @@
             "quality": "FHD",
             "videoType": "HLS"
           }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-author-introduction.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
         ]
       }
     },
@@ -71,6 +78,13 @@
             "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/d3fbcbf7c0291fe53480a8334fb52691/manifest/video.m3u8",
             "quality": "FHD",
             "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
           }
         ]
       }
@@ -94,6 +108,13 @@
             "quality": "FHD",
             "videoType": "HLS"
           }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-dutch-oven.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
         ]
       }
     },
@@ -115,6 +136,13 @@
             "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/f9b8d03622df71b0290266db72bad101/manifest/video.m3u8",
             "quality": "FHD",
             "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-maya.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
           }
         ]
       }
@@ -138,6 +166,13 @@
             "quality": "FHD",
             "videoType": "HLS"
           }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-between-supper-and-dreams.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
         ]
       }
     },
@@ -159,6 +194,13 @@
             "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/6a2856c3b0ae7d203284d6ec88d8c931/manifest/video.m3u8",
             "quality": "FHD",
             "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-nate-mercer-interview.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
           }
         ]
       }
@@ -182,6 +224,13 @@
             "quality": "FHD",
             "videoType": "HLS"
           }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-chirp.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
         ]
       }
     },
@@ -203,6 +252,13 @@
             "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/b23b1ad437ab6a0cd574f3a520c5fb14/manifest/video.m3u8",
             "quality": "FHD",
             "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-chirp-town-tour.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
           }
         ]
       }
@@ -226,6 +282,13 @@
             "quality": "FHD",
             "videoType": "HLS"
           }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-chirp-apartment.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
         ]
       }
     },
@@ -247,6 +310,13 @@
             "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/ac176e80bbbf9ca8619b1ae80ab270e9/manifest/video.m3u8",
             "quality": "FHD",
             "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cold-grit-hootch.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
           }
         ]
       }
@@ -270,6 +340,13 @@
             "quality": "FHD",
             "videoType": "HLS"
           }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/on-being-a-writer-of-fiction.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
         ]
       }
     },
@@ -291,6 +368,13 @@
             "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/bf67535e5581a2d40d254f9d6f07a49a/manifest/video.m3u8",
             "quality": "FHD",
             "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/cassie-walker-beyond-the-character.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
           }
         ]
       }
@@ -314,6 +398,13 @@
             "quality": "FHD",
             "videoType": "HLS"
           }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/elena-keway-on-playing-maya-runninghorse.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
+          }
         ]
       }
     },
@@ -335,6 +426,13 @@
             "url": "https://customer-plkeo87xlhlp9muj.cloudflarestream.com/c8324a07890160f94cb369b6d242fd40/manifest/video.m3u8",
             "quality": "FHD",
             "videoType": "HLS"
+          }
+        ],
+        "captions": [
+          {
+            "url": "https://lrhasha.github.io/roku-feed/captions/judy-prescott-the-heart-of-the-dutch-oven.vtt",
+            "language": "en",
+            "captionType": "CLOSED_CAPTION"
           }
         ]
       }
